@@ -1,14 +1,14 @@
 [
   {
-    "column_name": "deputy_id",
-    "data_type": "integer",
+    "column_name": "panel_deputy",
+    "data_type": "boolean",
     "column_default": null,
     "is_nullable": "YES",
     "character_maximum_length": null
   },
   {
-    "column_name": "panel_deputy",
-    "data_type": "boolean",
+    "column_name": "deputy_id",
+    "data_type": "integer",
     "column_default": null,
     "is_nullable": "YES",
     "character_maximum_length": null
@@ -60,6 +60,13 @@
     "data_type": "character varying",
     "column_default": "NULL::character varying",
     "is_nullable": "YES",
+    "character_maximum_length": 255
+  },
+  {
+    "column_name": "paneldeputystatus",
+    "data_type": "character varying",
+    "column_default": null,
+    "is_nullable": "NO",
     "character_maximum_length": 255
   },
   {
