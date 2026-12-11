@@ -49,6 +49,27 @@
     "character_maximum_length": null
   },
   {
+    "column_name": "attorneymentalactpermission",
+    "data_type": "integer",
+    "column_default": "1",
+    "is_nullable": "YES",
+    "character_maximum_length": null
+  },
+  {
+    "column_name": "attorneydeclarationsignaturedate",
+    "data_type": "date",
+    "column_default": null,
+    "is_nullable": "YES",
+    "character_maximum_length": null
+  },
+  {
+    "column_name": "attorneydeclarationsignature",
+    "data_type": "boolean",
+    "column_default": null,
+    "is_nullable": "YES",
+    "character_maximum_length": null
+  },
+  {
     "column_name": "attorneydeclarationsignaturewitness",
     "data_type": "boolean",
     "column_default": "false",
@@ -553,27 +574,6 @@
     "character_maximum_length": null
   },
   {
-    "column_name": "attorneymentalactpermission",
-    "data_type": "integer",
-    "column_default": "1",
-    "is_nullable": "YES",
-    "character_maximum_length": null
-  },
-  {
-    "column_name": "attorneydeclarationsignaturedate",
-    "data_type": "date",
-    "column_default": null,
-    "is_nullable": "YES",
-    "character_maximum_length": null
-  },
-  {
-    "column_name": "attorneydeclarationsignature",
-    "data_type": "boolean",
-    "column_default": null,
-    "is_nullable": "YES",
-    "character_maximum_length": null
-  },
-  {
     "column_name": "title",
     "data_type": "character varying",
     "column_default": "NULL::character varying",
@@ -595,14 +595,7 @@
     "character_maximum_length": 255
   },
   {
-    "column_name": "signingonbehalffullname",
-    "data_type": "character varying",
-    "column_default": "NULL::character varying",
-    "is_nullable": "YES",
-    "character_maximum_length": 255
-  },
-  {
-    "column_name": "orderstatusnotes",
+    "column_name": "otherepainfo",
     "data_type": "text",
     "column_default": null,
     "is_nullable": "YES",
@@ -616,6 +609,13 @@
     "character_maximum_length": null
   },
   {
+    "column_name": "additionalinfooldforms",
+    "data_type": "text",
+    "column_default": null,
+    "is_nullable": "YES",
+    "character_maximum_length": null
+  },
+  {
     "column_name": "status",
     "data_type": "character varying",
     "column_default": "NULL::character varying",
@@ -623,32 +623,25 @@
     "character_maximum_length": 255
   },
   {
-    "column_name": "otherepainfo",
+    "column_name": "signingonbehalffullname",
+    "data_type": "character varying",
+    "column_default": "NULL::character varying",
+    "is_nullable": "YES",
+    "character_maximum_length": 255
+  },
+  {
+    "column_name": "attorneydeclarationsignatoryfullname",
+    "data_type": "character varying",
+    "column_default": "NULL::character varying",
+    "is_nullable": "YES",
+    "character_maximum_length": 255
+  },
+  {
+    "column_name": "instructions",
     "data_type": "text",
     "column_default": null,
     "is_nullable": "YES",
     "character_maximum_length": null
-  },
-  {
-    "column_name": "orderclosurereason",
-    "data_type": "character varying",
-    "column_default": "NULL::character varying",
-    "is_nullable": "YES",
-    "character_maximum_length": 255
-  },
-  {
-    "column_name": "ordersubtype",
-    "data_type": "character varying",
-    "column_default": "NULL::character varying",
-    "is_nullable": "YES",
-    "character_maximum_length": 255
-  },
-  {
-    "column_name": "orderstatus",
-    "data_type": "character varying",
-    "column_default": "NULL::character varying",
-    "is_nullable": "YES",
-    "character_maximum_length": 255
   },
   {
     "column_name": "batchid",
@@ -658,14 +651,21 @@
     "character_maximum_length": 255
   },
   {
-    "column_name": "caserecnumber",
+    "column_name": "cardpaymentcontact",
+    "data_type": "text",
+    "column_default": null,
+    "is_nullable": "YES",
+    "character_maximum_length": null
+  },
+  {
+    "column_name": "howattorneysact",
     "data_type": "character varying",
     "column_default": "NULL::character varying",
     "is_nullable": "YES",
     "character_maximum_length": 255
   },
   {
-    "column_name": "filelocationdescription",
+    "column_name": "howreplacementattorneysact",
     "data_type": "character varying",
     "column_default": "NULL::character varying",
     "is_nullable": "YES",
@@ -693,35 +693,7 @@
     "character_maximum_length": 255
   },
   {
-    "column_name": "cardpaymentcontact",
-    "data_type": "text",
-    "column_default": null,
-    "is_nullable": "YES",
-    "character_maximum_length": null
-  },
-  {
-    "column_name": "howattorneysact",
-    "data_type": "character varying",
-    "column_default": "NULL::character varying",
-    "is_nullable": "YES",
-    "character_maximum_length": 255
-  },
-  {
-    "column_name": "howreplacementattorneysact",
-    "data_type": "character varying",
-    "column_default": "NULL::character varying",
-    "is_nullable": "YES",
-    "character_maximum_length": 255
-  },
-  {
     "column_name": "attorneyactdecisions",
-    "data_type": "character varying",
-    "column_default": "NULL::character varying",
-    "is_nullable": "YES",
-    "character_maximum_length": 255
-  },
-  {
-    "column_name": "lpadonorsignatoryfullname",
     "data_type": "character varying",
     "column_default": "NULL::character varying",
     "is_nullable": "YES",
@@ -735,25 +707,11 @@
     "character_maximum_length": 255
   },
   {
-    "column_name": "previouslpainfo",
-    "data_type": "text",
-    "column_default": null,
-    "is_nullable": "YES",
-    "character_maximum_length": null
-  },
-  {
     "column_name": "replacementorder",
     "data_type": "text",
     "column_default": null,
     "is_nullable": "YES",
     "character_maximum_length": null
-  },
-  {
-    "column_name": "applicantsignatoryfullname",
-    "data_type": "character varying",
-    "column_default": "NULL::character varying",
-    "is_nullable": "YES",
-    "character_maximum_length": 255
   },
   {
     "column_name": "additionalinfo",
@@ -763,14 +721,7 @@
     "character_maximum_length": null
   },
   {
-    "column_name": "lifesustainingtreatment",
-    "data_type": "character varying",
-    "column_default": "NULL::character varying",
-    "is_nullable": "YES",
-    "character_maximum_length": 255
-  },
-  {
-    "column_name": "attorneydeclarationsignatoryfullname",
+    "column_name": "lpadonorsignatoryfullname",
     "data_type": "character varying",
     "column_default": "NULL::character varying",
     "is_nullable": "YES",
@@ -784,11 +735,39 @@
     "character_maximum_length": 255
   },
   {
+    "column_name": "previouslpainfo",
+    "data_type": "text",
+    "column_default": null,
+    "is_nullable": "YES",
+    "character_maximum_length": null
+  },
+  {
     "column_name": "onlinelpaid",
     "data_type": "character varying",
     "column_default": "NULL::character varying",
     "is_nullable": "YES",
     "character_maximum_length": 12
+  },
+  {
+    "column_name": "applicantsignatoryfullname",
+    "data_type": "character varying",
+    "column_default": "NULL::character varying",
+    "is_nullable": "YES",
+    "character_maximum_length": 255
+  },
+  {
+    "column_name": "orderstatus",
+    "data_type": "character varying",
+    "column_default": "NULL::character varying",
+    "is_nullable": "YES",
+    "character_maximum_length": 255
+  },
+  {
+    "column_name": "lifesustainingtreatment",
+    "data_type": "character varying",
+    "column_default": "NULL::character varying",
+    "is_nullable": "YES",
+    "character_maximum_length": 255
   },
   {
     "column_name": "paymentid",
@@ -799,6 +778,48 @@
   },
   {
     "column_name": "paymentamount",
+    "data_type": "character varying",
+    "column_default": "NULL::character varying",
+    "is_nullable": "YES",
+    "character_maximum_length": 255
+  },
+  {
+    "column_name": "orderstatusnotes",
+    "data_type": "text",
+    "column_default": null,
+    "is_nullable": "YES",
+    "character_maximum_length": null
+  },
+  {
+    "column_name": "caserecnumber",
+    "data_type": "character varying",
+    "column_default": "NULL::character varying",
+    "is_nullable": "YES",
+    "character_maximum_length": 255
+  },
+  {
+    "column_name": "filelocationdescription",
+    "data_type": "character varying",
+    "column_default": "NULL::character varying",
+    "is_nullable": "YES",
+    "character_maximum_length": 255
+  },
+  {
+    "column_name": "preferences",
+    "data_type": "text",
+    "column_default": null,
+    "is_nullable": "YES",
+    "character_maximum_length": null
+  },
+  {
+    "column_name": "orderclosurereason",
+    "data_type": "character varying",
+    "column_default": "NULL::character varying",
+    "is_nullable": "YES",
+    "character_maximum_length": 255
+  },
+  {
+    "column_name": "ordersubtype",
     "data_type": "character varying",
     "column_default": "NULL::character varying",
     "is_nullable": "YES",
