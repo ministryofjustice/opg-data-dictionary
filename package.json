@@ -12,7 +12,7 @@
   "author": "Matt Machell",
   "license": "MIT",
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.6",
+    "@11ty/eleventy": "^3.2.0",
     "dayjs": "^1.11.0",
     "govuk-frontend": "^4.0.1",
     "sass": "^1.49.9"
